@@ -439,6 +439,7 @@ MonoBehaviour:
   myRigidbody2D: {fileID: 906198795}
   friction: {x: -0.1, y: 0}
   speed: 10
+  speedRun: 20
   forceJump: 10
 --- !u!1 &1062775751
 GameObject:

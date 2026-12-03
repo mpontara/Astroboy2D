@@ -16,10 +16,13 @@ public class Player : MonoBehaviour
     [Header("Animation Setup")]
     public float jumpScaleY = 1.5f;
     public float jumpScaleX = .7f;
+    public float landScaleY = .7f;
+    public float landScaleX = 1.5f;
     public float animationDuration = .3f;
     public Ease ease = Ease.OutBack;
 
     private float _currentSpeed;
+    private bool _isAirborne = true;
 
     private void Update()
     {
@@ -61,7 +64,8 @@ public class Player : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space))
         {
             //myRigidbody2D.MovePosition(myRigidbody2D.position - velocity * Time.deltaTime);
-            myRigidbody2D.linearVelocity = Vector2.up * forceJump;  
+            myRigidbody2D.linearVelocity = Vector2.up * forceJump;
+            _isAirborne = true;
             // restear o tamanho do jogador
             myRigidbody2D.transform.localScale = Vector2.one;
 
@@ -77,6 +81,22 @@ public class Player : MonoBehaviour
     {
         myRigidbody2D.transform.DOScaleY(jumpScaleY, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
         myRigidbody2D.transform.DOScaleX(jumpScaleX, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (!_isAirborne) return;
+
+        _isAirborne = false;
+        myRigidbody2D.transform.localScale = Vector2.one;
+        DOTween.Kill(myRigidbody2D.transform);
+        HandleScaleLand();
+    }
+
+    private void HandleScaleLand()
+    {
+        myRigidbody2D.transform.DOScaleY(landScaleY, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+        myRigidbody2D.transform.DOScaleX(landScaleX, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
     }
 
 }

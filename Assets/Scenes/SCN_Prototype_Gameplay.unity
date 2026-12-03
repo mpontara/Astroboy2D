@@ -787,6 +787,8 @@ MonoBehaviour:
   forceJump: 10
   jumpScaleY: 1.5
   jumpScaleX: 0.7
+  landScaleY: 0.7
+  landScaleX: 1.5
   animationDuration: 0.3
   ease: 27
 --- !u!114 &906198800

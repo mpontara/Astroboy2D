@@ -1,124 +1,146 @@
-using UnityEngine;
 using DG.Tweening;
+using UnityEngine;
 
 public class Player : MonoBehaviour
 {
-
     [Header("Speed Setup")]
     public Rigidbody2D myRigidbody2D;
-    public Vector2 friction = new Vector2(.1f, 0);
-    public float speed;
-    public float speedRun;
-    public float forceJump = 2f;
+    public float friction = 10f;
+    public float speed = 5f;
+    public float speedRun = 9f;
+    public float forceJump = 8f;
 
     [Header("Animation Player")]
     public string boolRun = "Run";
     public string boolJump = "Jump";
     public string boolFall = "Fall";
     public string boolLand = "Land";
+    public string triggerDeath = "Death";
     public Animator animator;
-    public float playerSwipeDuration = 1f;
-    
-
-    
+    public HealthBase _healthBase;
+    public float playerSwipeDuration = 0.25f;
 
     [Header("Animation Setup")]
     public float jumpScaleY = 1.5f;
-    public float jumpScaleX = .7f;
-    public float landScaleY = .7f;
+    public float jumpScaleX = 0.7f;
+    public float landScaleY = 0.7f;
     public float landScaleX = 1.5f;
-    public float animationDuration = .3f;
+    public float animationDuration = 0.3f;
     public Ease ease = Ease.OutBack;
-
-
 
     private float _currentSpeed;
     private bool _isAirborne = true;
     private bool _isFalling = false;
 
-    private void Update()
+    private void Awake()
     {
-      HandleMovement();
-      HandleJump();
-      CheckJumpApexAndFall();
+        if (myRigidbody2D == null)
+        {
+            myRigidbody2D = GetComponent<Rigidbody2D>();
+        }
+
+        if (_healthBase != null)
+        {
+            _healthBase.OnKill += OnPlayerKill;
+        }
     }
 
-   
+    private void OnPlayerKill()
+    {
+        if (_healthBase != null)
+        {
+            _healthBase.OnKill -= OnPlayerKill;
+        }
+
+        if (animator != null)
+        {
+            animator.SetTrigger(triggerDeath);
+        }
+    }
+
+    private void Update()
+    {
+        HandleMovement();
+        HandleJump();
+        CheckJumpApexAndFall();
+    }
 
     private void HandleMovement()
     {
-        if(Input.GetKey(KeyCode.LeftControl))
+        if (myRigidbody2D == null)
+            return;
+
+        if (Input.GetKey(KeyCode.LeftControl))
         {
             _currentSpeed = speedRun;
-            animator.speed = 2f;
+            if (animator != null) animator.speed = 2f;
         }
         else
         {
             _currentSpeed = speed;
-            animator.speed = 1f;
+            if (animator != null) animator.speed = 1f;
         }
+
+        float nextX = myRigidbody2D.linearVelocity.x;
+        bool isMoving = false;
 
         if (Input.GetKey(KeyCode.LeftArrow))
         {
-            //myRigidbody2D.MovePosition(myRigidbody2D.position - velocity * Time.deltaTime);
-            myRigidbody2D.linearVelocity = new Vector2(-_currentSpeed, myRigidbody2D.position.y);
-            //myRigidbody2D.transform.localScale = new Vector3(-1, 1, 1);
+            nextX = -_currentSpeed;
+            isMoving = true;
 
-            if(myRigidbody2D.transform.localScale.x != -1)
+            if (!Mathf.Approximately(myRigidbody2D.transform.localScale.x, -1f))
             {
-                myRigidbody2D.transform.DOScaleX(-1, playerSwipeDuration);
+                myRigidbody2D.transform.DOScaleX(-1f, playerSwipeDuration);
             }
-                
-            animator.SetBool(boolRun, true);
         }
-        else if(Input.GetKey(KeyCode.RightArrow))
+        else if (Input.GetKey(KeyCode.RightArrow))
         {
-            //myRigidbody2D.MovePosition(myRigidbody2D.position + velocity * Time.deltaTime);
-            myRigidbody2D.linearVelocity = new Vector2(_currentSpeed, myRigidbody2D.position.y);
-            //myRigidbody2D.transform.localScale = new Vector3(1, 1, 1);
-            if(myRigidbody2D.transform.localScale.x != 1)
-            {
-                myRigidbody2D.transform.DOScaleX(1, playerSwipeDuration);
-            }
+            nextX = _currentSpeed;
+            isMoving = true;
 
-            animator.SetBool(boolRun, true);
+            if (!Mathf.Approximately(myRigidbody2D.transform.localScale.x, 1f))
+            {
+                myRigidbody2D.transform.DOScaleX(1f, playerSwipeDuration);
+            }
         }
         else
         {
-            animator.SetBool(boolRun, false); 
+            nextX = Mathf.MoveTowards(nextX, 0f, friction * Time.deltaTime);
         }
 
-        if(myRigidbody2D.linearVelocity.x > 0)
-        {
-            myRigidbody2D.linearVelocity += friction; 
-        }
-        else if(myRigidbody2D.linearVelocity.x < 0)
-        {
-            myRigidbody2D.linearVelocity -= friction; 
-        }
+        myRigidbody2D.linearVelocity = new Vector2(nextX, myRigidbody2D.linearVelocity.y);
 
+        if (animator != null)
+        {
+            animator.SetBool(boolRun, isMoving);
+        }
     }
 
     private void HandleJump()
     {
+        if (myRigidbody2D == null)
+            return;
+
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            //myRigidbody2D.MovePosition(myRigidbody2D.position - velocity * Time.deltaTime);
-            myRigidbody2D.linearVelocity = Vector2.up * forceJump;
+            myRigidbody2D.linearVelocity = new Vector2(myRigidbody2D.linearVelocity.x, forceJump);
             _isAirborne = true;
-            
+            _isFalling = false;
+
             myRigidbody2D.transform.localScale = Vector2.one;
 
-            // mata a animação existente em caso do jogador apertar varias vezes o botao
-            //DOTween.Kill(myRigidbody2D.transform);
-            animator.SetBool(boolJump, true);
-    
+            if (animator != null)
+            {
+                animator.SetBool(boolFall, false);
+                animator.SetBool(boolLand, false);
+                animator.SetBool(boolJump, true);
+            }
         }
-        else
+        else if (animator != null)
         {
-           animator.SetBool(boolJump, false); 
+            animator.SetBool(boolJump, false);
         }
-
     }
 
     private void HandleScaleJump()
@@ -134,35 +156,45 @@ public class Player : MonoBehaviour
 
         _isAirborne = false;
         _isFalling = false;
-        animator.SetBool(boolFall, _isFalling);
-        animator.SetBool(boolLand, true);
-        myRigidbody2D.transform.localScale = Vector2.one;
+
+        if (animator != null)
+        {
+            animator.SetBool(boolFall, false);
+            animator.SetBool(boolLand, true);
+        }
+
         DOTween.Kill(myRigidbody2D.transform);
-        //HandleScaleLand();
-        //ResetAnimator();
+        myRigidbody2D.transform.localScale = Vector2.one;
     }
 
     private void HandleScaleLand()
     {
-        animator.SetBool(boolLand, true); 
-        //myRigidbody2D.transform.DOScaleY(landScaleY, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
-        //myRigidbody2D.transform.DOScaleX(landScaleX, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+        if (animator != null)
+        {
+            animator.SetBool(boolLand, true);
+        }
+
+        myRigidbody2D.transform.DOScaleY(landScaleY, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+        myRigidbody2D.transform.DOScaleX(landScaleX, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
     }
 
     private void CheckJumpApexAndFall()
     {
-        if (!_isAirborne || _isFalling)
+        if (myRigidbody2D == null || !_isAirborne || _isFalling)
             return;
 
         if (myRigidbody2D.linearVelocity.y < 0f)
         {
             _isFalling = true;
-            animator.SetBool(boolFall, _isFalling);
-            
+            if (animator != null)
+            {
+                animator.SetBool(boolFall, true);
+            }
         }
-
     }
 
-
-
+    public void DestroyMe()
+    {
+        Destroy(gameObject);
+    }
 }

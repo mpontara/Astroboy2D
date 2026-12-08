@@ -1,20 +1,27 @@
 using UnityEngine;
+using System;
+using System.Collections.Generic;
+using System.Collections;
 
 public class HealthBase : MonoBehaviour
 {
+    public Action OnKill;  
+
     public int startLife = 10;
-
     public bool destroyOnKill = false;
-
     public float delayOnKill = 0f;
-
     private int _currentLife; 
-
     private bool _isDead = false;
+
+    [SerializeField] private FlashColor _flashColor;
 
     private void Awake()
     {
        Init();
+       if(_flashColor == null)
+       {
+            _flashColor = GetComponent<FlashColor>();
+       }
     }
 
     private void Init()
@@ -33,6 +40,11 @@ public class HealthBase : MonoBehaviour
         {
             Kill();
         }
+
+        if(_flashColor != null)
+        {
+            _flashColor.Flash();
+        }
     }
 
     private void Kill()
@@ -42,6 +54,8 @@ public class HealthBase : MonoBehaviour
         {
             Destroy(gameObject, delayOnKill);
         }
+
+        OnKill?.Invoke();
 
     }
 

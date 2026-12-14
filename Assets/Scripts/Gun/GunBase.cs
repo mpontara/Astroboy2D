@@ -13,6 +13,11 @@ public class GunBase : MonoBehaviour
 
     public Transform playerSideReference;
 
+    private void Awake()
+    {
+        playerSideReference = GetComponentInParent<Player>().gameObject.transform;
+    }
+
 
     // Update is called once per frame
     void Update()

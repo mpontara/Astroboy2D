@@ -5,9 +5,10 @@ using Pontara.Core.Singleton;
 public class ItemManager : Singleton<ItemManager>
 {
     [Header("HUD")]
-    [SerializeField] private TMP_Text coinsText;
-    [SerializeField] private string prefix = "";
-    public int coins; 
+    //[SerializeField] private TMP_Text coinsText;
+    //[SerializeField] private string prefix = "";
+    public TextMeshProUGUI uiTextCoins;
+    public SOInt coins; 
 
     private void Start()
     {
@@ -16,21 +17,27 @@ public class ItemManager : Singleton<ItemManager>
 
     private void Reset()
     {
-        coins = 0;
+        coins.value = 0;
         UpdateHUD();
     }
 
     public void AddCoins(int amount = 1)
     {
-        coins += amount;
+        coins.value += amount;
         UpdateHUD();
     }
 
     private void UpdateHUD()
     {
-        if (coinsText != null)
-        {
-            coinsText.text = $"{prefix}{coins}";
-        }
+
+        
+        //UIinGameManager.UpdateTextCoins(coins.value.ToString());
+
+        //uiTextCoins.text = coins.ToString(); 
+
+        //if (coinsText != null)
+        //{
+        //    coinsText.text = $"{prefix}{coins}";
+        //}
     }
 }

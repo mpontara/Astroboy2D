@@ -3,31 +3,14 @@ using UnityEngine;
 
 public class Player : MonoBehaviour
 {
-    [Header("Speed Setup")]
+    //public Animator animator;
     public Rigidbody2D myRigidbody2D;
-    public float friction = 10f;
-    public float speed = 5f;
-    public float speedRun = 9f;
-    public float forceJump = 8f;
-
-    [Header("Animation Player")]
-    public string boolRun = "Run";
-    public string boolJump = "Jump";
-    public string boolFall = "Fall";
-    public string boolLand = "Land";
-    public string triggerDeath = "Death";
-    public Animator animator;
     public HealthBase _healthBase;
-    public float playerSwipeDuration = 0.25f;
 
-    [Header("Animation Setup")]
-    public float jumpScaleY = 1.5f;
-    public float jumpScaleX = 0.7f;
-    public float landScaleY = 0.7f;
-    public float landScaleX = 1.5f;
-    public float animationDuration = 0.3f;
-    public Ease ease = Ease.OutBack;
+    [Header("SO Player Setup")]
+    public SOPlayerSetup SOPlayerSetup;
 
+    private Animator _currentPlayer;
     private float _currentSpeed;
     private bool _isAirborne = true;
     private bool _isFalling = false;
@@ -43,6 +26,16 @@ public class Player : MonoBehaviour
         {
             _healthBase.OnKill += OnPlayerKill;
         }
+
+        _currentPlayer = Instantiate(SOPlayerSetup.player, transform);
+    }
+
+    private void OnDestroy()
+    {
+        if (_healthBase != null)
+        {
+            _healthBase.OnKill -= OnPlayerKill;
+        }
     }
 
     private void OnPlayerKill()
@@ -52,14 +45,17 @@ public class Player : MonoBehaviour
             _healthBase.OnKill -= OnPlayerKill;
         }
 
-        if (animator != null)
+        if (_currentPlayer != null && SOPlayerSetup != null)
         {
-            animator.SetTrigger(triggerDeath);
+            _currentPlayer.SetTrigger(SOPlayerSetup.triggerDeath);
         }
     }
 
     private void Update()
     {
+        if (SOPlayerSetup == null)
+            return;
+
         HandleMovement();
         HandleJump();
         CheckJumpApexAndFall();
@@ -70,15 +66,12 @@ public class Player : MonoBehaviour
         if (myRigidbody2D == null)
             return;
 
-        if (Input.GetKey(KeyCode.LeftControl))
+        bool isRunning = Input.GetKey(KeyCode.LeftControl);
+        _currentSpeed = isRunning ? SOPlayerSetup.speedRun : SOPlayerSetup.speed;
+
+        if (_currentPlayer != null)
         {
-            _currentSpeed = speedRun;
-            if (animator != null) animator.speed = 2f;
-        }
-        else
-        {
-            _currentSpeed = speed;
-            if (animator != null) animator.speed = 1f;
+            _currentPlayer.speed = isRunning ? 2f : 1f;
         }
 
         float nextX = myRigidbody2D.linearVelocity.x;
@@ -89,9 +82,9 @@ public class Player : MonoBehaviour
             nextX = -_currentSpeed;
             isMoving = true;
 
-            if (!Mathf.Approximately(myRigidbody2D.transform.localScale.x, -1f))
+            if (!Mathf.Approximately(transform.localScale.x, -1f))
             {
-                myRigidbody2D.transform.DOScaleX(-1f, playerSwipeDuration);
+                transform.DOScaleX(-1f, SOPlayerSetup.AnimationDuration);
             }
         }
         else if (Input.GetKey(KeyCode.RightArrow))
@@ -99,21 +92,21 @@ public class Player : MonoBehaviour
             nextX = _currentSpeed;
             isMoving = true;
 
-            if (!Mathf.Approximately(myRigidbody2D.transform.localScale.x, 1f))
+            if (!Mathf.Approximately(transform.localScale.x, 1f))
             {
-                myRigidbody2D.transform.DOScaleX(1f, playerSwipeDuration);
+                transform.DOScaleX(1f, SOPlayerSetup.AnimationDuration);
             }
         }
         else
         {
-            nextX = Mathf.MoveTowards(nextX, 0f, friction * Time.deltaTime);
+            nextX = Mathf.MoveTowards(nextX, 0f, SOPlayerSetup.friction.x * Time.deltaTime);
         }
 
         myRigidbody2D.linearVelocity = new Vector2(nextX, myRigidbody2D.linearVelocity.y);
 
-        if (animator != null)
+        if (_currentPlayer != null)
         {
-            animator.SetBool(boolRun, isMoving);
+            _currentPlayer.SetBool(SOPlayerSetup.boolRun, isMoving);
         }
     }
 
@@ -122,31 +115,40 @@ public class Player : MonoBehaviour
         if (myRigidbody2D == null)
             return;
 
-        if (Input.GetKeyDown(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space) && !_isAirborne)
         {
-            myRigidbody2D.linearVelocity = new Vector2(myRigidbody2D.linearVelocity.x, forceJump);
+            myRigidbody2D.linearVelocity = new Vector2(myRigidbody2D.linearVelocity.x, SOPlayerSetup.forceJump);
             _isAirborne = true;
             _isFalling = false;
 
-            myRigidbody2D.transform.localScale = Vector2.one;
+            DOTween.Kill(transform);
+            transform.localScale = Vector3.one;
+            HandleScaleJump();
 
-            if (animator != null)
+            if (_currentPlayer != null)
             {
-                animator.SetBool(boolFall, false);
-                animator.SetBool(boolLand, false);
-                animator.SetBool(boolJump, true);
+                _currentPlayer.SetBool(SOPlayerSetup.boolFall, false);
+                _currentPlayer.SetBool(SOPlayerSetup.boolLand, false);
+                _currentPlayer.SetBool(SOPlayerSetup.boolJump, true);
             }
         }
-        else if (animator != null)
+        else if (_currentPlayer != null)
         {
-            animator.SetBool(boolJump, false);
+            _currentPlayer.SetBool(SOPlayerSetup.boolJump, false);
         }
     }
 
     private void HandleScaleJump()
     {
-        myRigidbody2D.transform.DOScaleY(jumpScaleY, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
-        myRigidbody2D.transform.DOScaleX(jumpScaleX, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+        transform
+            .DOScaleY(SOPlayerSetup.JumpScaleY, SOPlayerSetup.AnimationDuration)
+            .SetLoops(2, LoopType.Yoyo)
+            .SetEase(SOPlayerSetup.ease);
+
+        transform
+            .DOScaleX(SOPlayerSetup.JumpScaleX, SOPlayerSetup.AnimationDuration)
+            .SetLoops(2, LoopType.Yoyo)
+            .SetEase(SOPlayerSetup.ease);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -157,25 +159,36 @@ public class Player : MonoBehaviour
         _isAirborne = false;
         _isFalling = false;
 
-        if (animator != null)
+        DOTween.Kill(transform);
+        transform.localScale = Vector3.one;
+
+        if (SOPlayerSetup != null)
         {
-            animator.SetBool(boolFall, false);
-            animator.SetBool(boolLand, true);
+            HandleScaleLand();
         }
 
-        DOTween.Kill(myRigidbody2D.transform);
-        myRigidbody2D.transform.localScale = Vector2.one;
+        if (_currentPlayer != null && SOPlayerSetup != null)
+        {
+            _currentPlayer.SetBool(SOPlayerSetup.boolFall, false);
+        }
     }
 
     private void HandleScaleLand()
     {
-        if (animator != null)
+        if (_currentPlayer != null)
         {
-            animator.SetBool(boolLand, true);
+            _currentPlayer.SetBool(SOPlayerSetup.boolLand, true);
         }
 
-        myRigidbody2D.transform.DOScaleY(landScaleY, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
-        myRigidbody2D.transform.DOScaleX(landScaleX, animationDuration).SetLoops(2, LoopType.Yoyo).SetEase(ease);
+        transform
+            .DOScaleY(SOPlayerSetup.LandScaleY, SOPlayerSetup.AnimationDuration)
+            .SetLoops(2, LoopType.Yoyo)
+            .SetEase(SOPlayerSetup.ease);
+
+        transform
+            .DOScaleX(SOPlayerSetup.LandScaleX, SOPlayerSetup.AnimationDuration)
+            .SetLoops(2, LoopType.Yoyo)
+            .SetEase(SOPlayerSetup.ease);
     }
 
     private void CheckJumpApexAndFall()
@@ -186,9 +199,9 @@ public class Player : MonoBehaviour
         if (myRigidbody2D.linearVelocity.y < 0f)
         {
             _isFalling = true;
-            if (animator != null)
+            if (_currentPlayer != null)
             {
-                animator.SetBool(boolFall, true);
+                _currentPlayer.SetBool(SOPlayerSetup.boolFall, true);
             }
         }
     }

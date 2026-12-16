@@ -10,8 +10,9 @@ public class HealthBase : MonoBehaviour
     public int startLife = 10;
     public bool destroyOnKill = false;
     public float delayOnKill = 0f;
-    private int _currentLife; 
+    public int _currentLife; 
     private bool _isDead = false;
+    
 
     private FlashColor _flashColor;
 
@@ -28,6 +29,7 @@ public class HealthBase : MonoBehaviour
     {
         _isDead = false;
         _currentLife = startLife;
+        Debug.Log(_currentLife);
     }
 
     public void Damage(int damage)
@@ -35,6 +37,8 @@ public class HealthBase : MonoBehaviour
         if(_isDead) return;
 
         _currentLife -= damage;
+        Debug.Log(_currentLife);
+        UIinGameManager.UpdateTextHeart(_currentLife.ToString());
 
         if(_currentLife <= 0)
         {
@@ -45,6 +49,15 @@ public class HealthBase : MonoBehaviour
         {
             _flashColor.Flash();
         }
+    }
+
+    public void Heal(int value)
+    {
+        if(_isDead) return;
+
+        _currentLife += value;
+        UIinGameManager.UpdateTextHeart(_currentLife.ToString());
+        Debug.Log(_currentLife);
     }
 
     private void Kill()

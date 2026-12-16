@@ -9,6 +9,7 @@ public class ItemManager : Singleton<ItemManager>
     //[SerializeField] private string prefix = "";
     public TextMeshProUGUI uiTextCoins;
     public SOInt coins; 
+    public SOInt heart;
 
     private void Start()
     {
@@ -18,7 +19,9 @@ public class ItemManager : Singleton<ItemManager>
     private void Reset()
     {
         coins.value = 0;
-        UpdateHUD();
+        //heart.value = 10;
+        UpdateHUD("coin");
+        UpdateHUD("heart");
     }
 
     public void AddCoins(int amount = 1)
@@ -27,11 +30,24 @@ public class ItemManager : Singleton<ItemManager>
         UpdateHUD();
     }
 
-    private void UpdateHUD()
+    public void AddHeart(int amount = 10)
+    {
+        //heart.value += amount;
+        UpdateHUD("heart");
+    }
+
+    private void UpdateHUD(string param = "coin")
     {
 
+        if(param == "coin")
+        {
+            UIinGameManager.UpdateTextCoins(coins.value.ToString());
+        }
+        else
+        {
+            UIinGameManager.UpdateTextHeart(heart.value.ToString());
+        }
         
-        //UIinGameManager.UpdateTextCoins(coins.value.ToString());
 
         //uiTextCoins.text = coins.ToString(); 
 

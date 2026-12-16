@@ -11,7 +11,7 @@ public class SOPlayerSetup : ScriptableObject
     public Vector2 friction = new Vector2(0.1f, 0f);
     public float speed = 5f;
     public float speedRun = 9f;
-    public float forceJump = 8f;
+    public float forceJump = 30f;
 
     [Header("Animation Setup")]
     public float JumpScaleY = 1.5f;

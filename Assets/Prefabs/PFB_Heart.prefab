@@ -107,6 +107,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemCollectableHeart
   compareTag: Player
+  timeToHide: 0.1
+  particleSystem: {fileID: 0}
+  graphicItem: {fileID: 0}
+  healthBase: {fileID: 0}
+  healAmount: {fileID: 0}
 --- !u!58 &3876406567907024269
 CircleCollider2D:
   m_ObjectHideFlags: 0

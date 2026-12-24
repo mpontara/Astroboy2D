@@ -15,6 +15,8 @@ public class Player : MonoBehaviour
     private bool _isAirborne = true;
     private bool _isFalling = false;
 
+    public ParticleSystem jumpVFX;
+
     private void Awake()
     {
         if (myRigidbody2D == null)
@@ -124,6 +126,8 @@ public class Player : MonoBehaviour
             DOTween.Kill(transform);
             transform.localScale = Vector3.one;
             HandleScaleJump();
+            PlayeJumpVFX();
+            
 
             if (_currentPlayer != null)
             {
@@ -136,6 +140,12 @@ public class Player : MonoBehaviour
         {
             _currentPlayer.SetBool(SOPlayerSetup.boolJump, false);
         }
+    }
+
+    private void PlayeJumpVFX()
+    {
+        //if(jumpVFX != null) jumpVFX.Play();
+        VFXmanager.Instance.PlayVFXbyType(VFXmanager.VFXtype.JUMP, transform.position);
     }
 
     private void HandleScaleJump()

@@ -47,6 +47,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BaseProjectile
   direction: {x: 40, y: 0, z: 0}
+  timeToDestroy: 1
+  side: 1
+  damageAmount: 1
 --- !u!58 &1837107804923998851
 CircleCollider2D:
   m_ObjectHideFlags: 0

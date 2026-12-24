@@ -730,7 +730,7 @@ MonoBehaviour:
   prefabProjectile: {fileID: 4956353860094975498, guid: 72102a84bb492bd449c40885f0d8c298, type: 3}
   positionToShoot: {fileID: 4435017353693572967}
   timeBetweenShoot: 0.3
-  playerSideReference: {fileID: 0}
+  playerSideReference: {fileID: 2616809535132260505}
 --- !u!1 &6651277824497377934
 GameObject:
   m_ObjectHideFlags: 0

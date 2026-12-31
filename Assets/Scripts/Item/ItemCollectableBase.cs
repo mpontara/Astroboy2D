@@ -6,9 +6,11 @@ public class ItemCollectableBase : MonoBehaviour
     public float timeToHide = .1f;
     public ParticleSystem particleSystem;
     public GameObject graphicItem;
+    public AudioSource audioSource;
 
     private void Awake()
     {
+        gameObject.SetActive(true);
         //if(particleSystem != null) particleSystem.transform.SetParent(null);
     }
 
@@ -38,6 +40,11 @@ public class ItemCollectableBase : MonoBehaviour
         if(particleSystem != null)
         {
             particleSystem.Play();
+        }
+
+        if(audioSource != null)
+        {
+            audioSource.Play();
         }
     }
 }

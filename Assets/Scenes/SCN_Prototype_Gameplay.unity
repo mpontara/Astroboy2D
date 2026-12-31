@@ -187,7 +187,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 11.891609, y: 0.9136331}
+  m_Offset: {x: 6.614105, y: 2.8434315}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -197,7 +197,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 226.00162, y: 6.2960668}
+  m_Size: {x: 236.55661, y: 2.7795467}
   m_EdgeRadius: 0
 --- !u!114 &53472206
 MonoBehaviour:
@@ -214,17 +214,25 @@ MonoBehaviour:
   m_Spline:
     m_IsOpenEnded: 1
     m_ControlPoints:
-    - position: {x: -101.04692, y: 1, z: 0}
-      leftTangent: {x: -1.3509979, y: 0.026022911, z: 0}
-      rightTangent: {x: 0.46629333, y: -0.008981705, z: 0}
+    - position: {x: -111.57571, y: 4.423464, z: 0}
+      leftTangent: {x: -1.3510056, y: 0.026023865, z: 0}
+      rightTangent: {x: 0.23013306, y: -0.004432678, z: 0}
       mode: 1
       height: 1
       spriteIndex: 0
       corner: 1
       m_CornerMode: 1
-    - position: {x: -41.287125, y: 3.2371368, z: 0}
-      leftTangent: {x: -25.692894, y: -1.3514252, z: 0}
-      rightTangent: {x: 21.626225, y: 1.1375217, z: 0}
+    - position: {x: -97.33279, y: 4.8734865, z: 0}
+      leftTangent: {x: -8.339394, y: -0.38697433, z: 0}
+      rightTangent: {x: 15.585999, y: 0.7232399, z: 0}
+      mode: 1
+      height: 1
+      spriteIndex: 0
+      corner: 1
+      m_CornerMode: 1
+    - position: {x: -64.61716, y: 6.793552, z: 0}
+      leftTangent: {x: -13.012695, y: -0.6844554, z: 0}
+      rightTangent: {x: 21.626339, y: 1.1375217, z: 0}
       mode: 1
       height: 1
       spriteIndex: 0
@@ -340,8 +348,8 @@ SpriteShapeRenderer:
   - {fileID: 21300000, guid: 608e61deb05c54660bebf5a4dd2ee02d, type: 3}
   - {fileID: 21300000, guid: 608e61deb05c54660bebf5a4dd2ee02d, type: 3}
   m_LocalAABB:
-    m_Center: {x: 14.218666, y: 2.8499281, z: 0}
-    m_Extent: {x: 115.32789, y: 5.084328, z: 0}
+    m_Center: {x: 8.954277, y: 4.183746, z: 0}
+    m_Extent: {x: 120.592285, y: 6.0758133, z: 0}
   m_SpriteSortPoint: 0
 --- !u!1 &95716933
 GameObject:
@@ -11446,7 +11454,7 @@ MonoBehaviour:
   myRigidbody2D: {fileID: 2124787762}
   _healthBase: {fileID: 2124787761}
   SOPlayerSetup: {fileID: 11400000, guid: edc7a0a9658663841a9585a7ae9cbf27, type: 2}
-  jumpVFX: {fileID: 0}
+  jumpVFX: {fileID: 9019212745600945596}
 --- !u!114 &2124787761
 MonoBehaviour:
   m_ObjectHideFlags: 0

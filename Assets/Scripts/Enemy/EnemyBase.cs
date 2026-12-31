@@ -8,6 +8,7 @@ public class EnemyBase : MonoBehaviour
     public string triggerDeath = "Death";
     public HealthBase healthBase;
     public float timeToDestroy = 1f;
+    public AudioSource audioSourceKill;
 
     private void Awake()
     {
@@ -21,6 +22,7 @@ public class EnemyBase : MonoBehaviour
     {
         healthBase.OnKill -= OnEnemyKill;
         PlayDeathAnimation();
+        if(audioSourceKill != null) audioSourceKill.Play();
         Destroy(gameObject, timeToDestroy);
     }
 

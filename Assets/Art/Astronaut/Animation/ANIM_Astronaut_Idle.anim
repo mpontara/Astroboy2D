@@ -7,7 +7,7 @@ AnimationClip:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ANIM_Astronaut_Idle
-  serializedVersion: 6
+  serializedVersion: 8
   m_Legacy: 0
   m_Compressed: 0
   m_UseHighQualityCurve: 1
@@ -2427,7 +2427,8 @@ AnimationClip:
       m_RotationOrder: 4
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_Eye_Open
   m_FloatCurves:
-  - curve:
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -2491,7 +2492,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_Eye_Open
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -2555,7 +2558,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_ClosedEye
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -2619,7 +2624,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eye/L_Closed_Eye
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -2683,7 +2690,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eye/L_Eye_Open
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -2711,7 +2720,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/Mouth/Mouth_Open
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -2739,6 +2750,7 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/Mouth/Mouth_Normal
     classID: 1
     script: {fileID: 0}
+    flags: 16
   m_PPtrCurves: []
   m_SampleRate: 60
   m_WrapMode: 0
@@ -2754,6 +2766,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 999773930
       attribute: 1
@@ -2761,6 +2776,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3829890825
       attribute: 1
@@ -2768,6 +2786,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2367593143
       attribute: 1
@@ -2775,6 +2796,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1077479257
       attribute: 1
@@ -2782,6 +2806,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2682859194
       attribute: 1
@@ -2789,6 +2816,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 302699837
       attribute: 1
@@ -2796,6 +2826,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3932978481
       attribute: 1
@@ -2803,6 +2836,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2389632210
       attribute: 1
@@ -2810,6 +2846,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 999773930
       attribute: 4
@@ -2817,6 +2856,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 587124923
       attribute: 4
@@ -2824,6 +2866,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3821716299
       attribute: 4
@@ -2831,6 +2876,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3829890825
       attribute: 4
@@ -2838,6 +2886,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 4262170034
       attribute: 4
@@ -2845,6 +2896,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 331884374
       attribute: 4
@@ -2852,6 +2906,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2682859194
       attribute: 4
@@ -2859,6 +2916,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1935533054
       attribute: 4
@@ -2866,6 +2926,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2947071735
       attribute: 4
@@ -2873,6 +2936,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1077479257
       attribute: 4
@@ -2880,6 +2946,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 302699837
       attribute: 4
@@ -2887,6 +2956,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2367593143
       attribute: 4
@@ -2894,6 +2966,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3721140747
       attribute: 4
@@ -2901,6 +2976,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 768540182
       attribute: 4
@@ -2908,6 +2986,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3542877631
       attribute: 4
@@ -2915,6 +2996,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 326279032
       attribute: 4
@@ -2922,6 +3006,9 @@ AnimationClip:
       typeID: 4
       customType: 4
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2367593143
       attribute: 3
@@ -2929,6 +3016,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1003638430
       attribute: 3
@@ -2936,6 +3026,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3289397232
       attribute: 3
@@ -2943,6 +3036,9 @@ AnimationClip:
       typeID: 4
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 3289397232
       attribute: 2086281974
@@ -2950,6 +3046,9 @@ AnimationClip:
       typeID: 1
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2822271404
       attribute: 2086281974
@@ -2957,6 +3056,9 @@ AnimationClip:
       typeID: 1
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 370617289
       attribute: 2086281974
@@ -2964,6 +3066,9 @@ AnimationClip:
       typeID: 1
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1003638430
       attribute: 2086281974
@@ -2971,6 +3076,9 @@ AnimationClip:
       typeID: 1
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 2990526837
       attribute: 2086281974
@@ -2978,6 +3086,9 @@ AnimationClip:
       typeID: 1
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     - serializedVersion: 2
       path: 1019460141
       attribute: 2086281974
@@ -2985,6 +3096,9 @@ AnimationClip:
       typeID: 1
       customType: 0
       isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+      metaData: 0
     pptrCurveMapping: []
   m_AnimationClipSettings:
     serializedVersion: 2
@@ -3007,7 +3121,8 @@ AnimationClip:
     m_HeightFromFeet: 0
     m_Mirror: 0
   m_EditorCurves:
-  - curve:
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3098,7 +3213,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3189,7 +3306,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3280,7 +3399,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3371,7 +3492,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3462,7 +3585,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3553,7 +3678,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3644,7 +3771,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3735,7 +3864,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3826,7 +3957,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -3917,7 +4050,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2/L_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4008,7 +4143,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2/L_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4099,7 +4236,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2/L_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4190,7 +4329,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4281,7 +4422,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4372,7 +4515,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4463,7 +4608,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4554,7 +4701,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4645,7 +4794,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4736,7 +4887,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2/R_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4827,7 +4980,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2/R_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -4918,7 +5073,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2/R_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5009,7 +5166,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5100,7 +5259,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5191,7 +5352,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5282,7 +5445,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5373,7 +5538,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5464,7 +5631,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5555,7 +5724,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5646,7 +5817,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5737,7 +5910,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5828,7 +6003,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -5919,7 +6096,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6010,7 +6189,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6101,7 +6282,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6192,7 +6375,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6283,7 +6468,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6374,7 +6561,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6465,7 +6654,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6556,7 +6747,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6647,7 +6840,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6738,7 +6933,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6829,7 +7026,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -6920,7 +7119,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7011,7 +7212,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7102,7 +7305,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7193,7 +7398,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7284,7 +7491,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7375,7 +7584,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7466,7 +7677,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2/L_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7557,7 +7770,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2/L_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7648,7 +7863,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2/L_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7739,7 +7956,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2/R_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7830,7 +8049,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2/R_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -7921,7 +8142,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2/R_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8084,7 +8307,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Antennae_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8247,7 +8472,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Antennae_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8410,7 +8637,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Antennae_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8501,7 +8730,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Cannon_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8592,7 +8823,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Cannon_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8683,7 +8916,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Cannon_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8774,7 +9009,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8865,7 +9102,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -8956,7 +9195,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9047,7 +9288,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9138,7 +9381,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9229,7 +9474,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9320,7 +9567,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9411,7 +9660,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9502,7 +9753,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9593,7 +9846,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9684,7 +9939,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9775,7 +10032,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9839,7 +10098,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_Eye_Open
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9903,7 +10164,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_ClosedEye
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -9967,7 +10230,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eye/L_Closed_Eye
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10031,7 +10296,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eye/L_Eye_Open
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10095,7 +10362,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eye/L_Eye_Open
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10159,7 +10428,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eye/L_Eye_Open
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10223,7 +10494,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eye/L_Eye_Open
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10287,7 +10560,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_Eye_Open
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10351,7 +10626,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_Eye_Open
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10415,7 +10692,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eye/R_Eye_Open
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10470,7 +10749,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eyebrow
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10525,7 +10806,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eyebrow
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10580,7 +10863,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/R_Eyebrow
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10635,7 +10920,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eyebrow
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10690,7 +10977,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eyebrow
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10745,7 +11034,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/L_Eyebrow
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10773,7 +11064,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/Mouth/Mouth_Open
     classID: 1
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
@@ -10801,8 +11094,10 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Astronaut_Face/Mouth/Mouth_Normal
     classID: 1
     script: {fileID: 0}
+    flags: 16
   m_EulerEditorCurves:
-  - curve:
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10812,7 +11107,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10822,7 +11119,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10832,7 +11131,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10842,7 +11143,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2/L_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10852,7 +11155,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2/L_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10862,7 +11167,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2/L_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10872,7 +11179,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10882,7 +11191,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10892,7 +11203,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10902,7 +11215,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2/L_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10912,7 +11227,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2/L_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10922,7 +11239,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2/L_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10932,7 +11251,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10942,7 +11263,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10952,7 +11275,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10962,7 +11287,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Cannon_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10972,7 +11299,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Cannon_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10982,7 +11311,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Cannon_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -10992,7 +11323,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11002,7 +11335,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11012,7 +11347,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11022,7 +11359,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11032,7 +11371,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11042,7 +11383,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11052,7 +11395,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11062,7 +11407,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11072,7 +11419,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11082,7 +11431,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2/R_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11092,7 +11443,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2/R_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11102,7 +11455,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/R_Leg/R_Leg2/R_Foot
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11112,7 +11467,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11122,7 +11479,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11132,7 +11491,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/L_Arm/L_Arm2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11142,7 +11503,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11152,7 +11515,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11162,7 +11527,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11172,7 +11539,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11182,7 +11551,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11192,7 +11563,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/L_Leg/L_Leg2
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11202,7 +11575,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11212,7 +11587,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11222,7 +11599,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11232,7 +11611,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Antennae_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11242,7 +11623,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Antennae_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11252,7 +11635,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/Head_1/Antennae_1
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11262,7 +11647,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2/R_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11272,7 +11659,9 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2/R_Hand
     classID: 4
     script: {fileID: 0}
-  - curve:
+    flags: 16
+  - serializedVersion: 2
+    curve:
       serializedVersion: 2
       m_Curve: []
       m_PreInfinity: 2
@@ -11282,6 +11671,7 @@ AnimationClip:
     path: SPR_Astronaut/Hips/Spine/R_Arm/R_Arm2/R_Hand
     classID: 4
     script: {fileID: 0}
+    flags: 16
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
   m_Events: []

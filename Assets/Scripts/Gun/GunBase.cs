@@ -5,7 +5,7 @@ using System.Collections;
 public class GunBase : MonoBehaviour
 {
     public ProjectileBase prefabProjectile;
-    public AudioRandomPlayAudioClips randomShoot;
+    public AudioSource audioShoot;
 
     public Transform positionToShoot;
     public float timeBetweenShoot = .3f;
@@ -46,7 +46,7 @@ public class GunBase : MonoBehaviour
 
     public void Shoot()
     {
-        if(randomShoot != null) randomShoot.PlayRandom();
+        if(audioShoot != null) audioShoot.Play();
 
         var projectile = Instantiate(prefabProjectile);
         projectile.transform.position = positionToShoot.position;
